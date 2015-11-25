@@ -1,6 +1,6 @@
 # Introduction
 
-In this tutorial we will build a JSON parser using a tokenizer. _SwiftParsec_ provides a type, `GenericTokenParser`, that helps us to build tokenizers. The JSON format is defined in [RFC 4627](https://www.ietf.org/rfc/rfc4627.txt). The parser will generate a data structure built from an enum representing the different JSON values. Here is the complete code:
+In this tutorial we will build a JSON parser using a tokenizer. _SwiftParsec_ provides a type, `GenericTokenParser`, that helps us to build tokenizers. The JSON format is defined in [RFC 4627](https://www.ietf.org/rfc/rfc4627.txt). The parser will generate a data structure built from an enum representing the different JSON values. Here is the complete code (you can skip to the explanation if you feel dazed and confused):
 
 ````swift
 import SwiftParsec
