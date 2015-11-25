@@ -1,6 +1,5 @@
-# Getting Started
+# Adding SwiftParsec to your project or workspace
 
-## Adding SwiftParsec to your project or workspace
 1. Download the framework to a suitable folder on your computer.
 2. Open the project or workspace you would like to use with _SwiftParsec_.
 3. Right-click in the Project navigator pane and choose 'Add Files to "My Project"...'.
