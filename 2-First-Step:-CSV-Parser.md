@@ -93,7 +93,7 @@ let csv = record.separatedBy(endOfLine)
 
 We finish with a parser that will apply to zero or more records separated by the `endOfLine` parser. The final parser will return an array containing arrays of strings (`[[String]]`).
 
-_Remark_: To test the code in a playground you might have to wrap the code in a function to prevent it from crashing. Something like this:
+_Remark_: Do not forget to add `import SwiftParsec` at the beginning of your file. Also, to test the code in a playground you might have to wrap it in a function to prevent it from crashing. Something like this:
 
 ````swift
 func csvParser() -> GenericParser<String, (), [[String]]> {
@@ -104,12 +104,12 @@ func csvParser() -> GenericParser<String, (), [[String]]> {
 
 Given this input:
 
-Last Name,First Name,Phone
-Appleseed,Johnny,123-456-7890
-Doe,John,234-567-8901
-Doe,Jane,345-678-9012
-Roe,"John ""Richard""",000-000-0000
-Roe,"Jane, J.",111-111-1111"
+Last Name,First Name,Phone  
+Appleseed,Johnny,123-456-7890  
+Doe,John,234-567-8901  
+Doe,Jane,345-678-9012  
+Roe,"John ""Richard""",000-000-0000  
+Roe,"Jane, J.",111-111-1111
 
 The parser will return:
 
@@ -124,4 +124,4 @@ The parser will return:
 ]
 ````
 
-In this example we have built a robust CSV parser with only 15 lines of code. It shows that learning how _SwiftParsec_ works worth the time. And we have barely unleashed the full potential of the library (this is where your jaw should drop). If you want to deepen your knowledge of _SwiftParsec_ you can read the tutorial [Digging Deeper - JSON Parser]()
+In this example we have built a robust CSV parser with only 15 lines of code. It shows that learning how _SwiftParsec_ works worth the time. And we have barely unleashed the full potential of the library (this is where your jaw should drop). If you want to deepen your knowledge of _SwiftParsec_ you can read the tutorial [Digging Deeper - JSON Parser](https://github.com/davedufresne/SwiftParsec/wiki/3-Digging-Deeper:-JSON-Parser)
