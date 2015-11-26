@@ -102,7 +102,7 @@ func csvParser() -> GenericParser<String, (), [[String]]> {
 }
 ````
 
-Passing the following input to `csvParser().test(csvData)`:
+Passing the following input as `csvData` to `csvParser().test(csvData)`:
 
 Last Name,First Name,Phone  
 Appleseed,Johnny,123-456-7890  
