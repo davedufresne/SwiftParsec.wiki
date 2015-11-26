@@ -93,7 +93,7 @@ let csv = record.separatedBy(endOfLine)
 
 We finish with a parser that will apply to zero or more records separated by the `endOfLine` parser. The final parser will return an array containing arrays of strings (`[[String]]`).
 
-_Remark_: Do not forget to add `import SwiftParsec` at the beginning of your file. Also, to test the code in a playground you might have to wrap it in a function to prevent it from crashing. Something like this:
+_Remark_: Do not forget to add `import SwiftParsec` at the top of your file. Also, to test the code in a playground you might have to wrap it in a function, or add type annotation on a few variables to prevent it from crashing (for now `generics + type inference == flimsy swiftc`, but I am sure it will be fixed). Something like this:
 
 ````swift
 func csvParser() -> GenericParser<String, (), [[String]]> {
@@ -102,7 +102,7 @@ func csvParser() -> GenericParser<String, (), [[String]]> {
 }
 ````
 
-Given this input:
+Passing the following input to `csvParser().test(csvData)`:
 
 Last Name,First Name,Phone  
 Appleseed,Johnny,123-456-7890  
@@ -111,7 +111,7 @@ Doe,Jane,345-678-9012
 Roe,"John ""Richard""",000-000-0000  
 Roe,"Jane, J.",111-111-1111
 
-The parser will return:
+will return:
 
 ````swift
 [
